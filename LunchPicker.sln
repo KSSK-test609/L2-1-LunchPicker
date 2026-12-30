@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LunchPicker", "LunchPicker.csproj", "{8B4E533C-2232-4B98-878C-D6B8A28A2FAF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B4E533C-2232-4B98-878C-D6B8A28A2FAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B4E533C-2232-4B98-878C-D6B8A28A2FAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B4E533C-2232-4B98-878C-D6B8A28A2FAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B4E533C-2232-4B98-878C-D6B8A28A2FAF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C528A606-56DD-4491-A09B-0C70F22E6F7C}
+	EndGlobalSection
+EndGlobal
